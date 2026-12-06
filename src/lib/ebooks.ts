@@ -27,7 +27,7 @@ export const ebooks: Ebook[] = [
     description: "Ideias para o café da manhã que acompanham seu desafio de 30 dias sem açúcar.",
     price: 19.90, color: "blue", coverImage: "/ebooks/desafio-sem-acucar.png",
     benefits: ["Explore ideias para o café da manhã sem açúcar.", "Acompanhe a proposta do Desafio 30 Dias."],
-    included: ["Conteúdo dedicado ao café da manhã sem açúcar", "E-book digital"], checkoutUrl: null,
+    included: ["Conteúdo dedicado ao café da manhã sem açúcar", "E-book digital"], checkoutUrl: "https://payfast.greenn.com.br/210669/offer/DU6w1c",
   },
   {
     slug: "cardapio-semanal-cafe-da-manha-fit-amazonico", title: "Cardápio Semanal – Café da Manhã Fit Amazônico",
