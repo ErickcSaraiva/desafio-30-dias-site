@@ -16,7 +16,7 @@ export function Footer() {
 
 export function BookCover({ ebook, large = false }: { ebook: Ebook; large?: boolean }) {
   if (ebook.coverImage) {
-    return <Image className={`book-cover-image ${large ? "book-cover-image-large" : ""}`} src={ebook.coverImage} alt="" width={720} height={1000} sizes={large ? "(max-width: 560px) 70vw, 280px" : "(max-width: 560px) 155px, 205px"} />;
+    return <Image className={`book-cover-image ${large ? "book-cover-image-large" : ""}`} src={ebook.coverImage} alt="" width={1100} height={1561} sizes={large ? "(max-width: 560px) 70vw, 280px" : "(max-width: 560px) 155px, 205px"} />;
   }
 
   return <div className={`book-cover cover-${ebook.color} ${large ? "book-cover-large" : ""}`} aria-hidden="true"><div className="cover-top">DESAFIO <strong>30 DIAS</strong><span>COLEÇÃO DIGITAL</span></div><div className="cover-title">{ebook.shortTitle}<small>{ebook.category}</small></div><div className="cover-art"><span>✳</span><span>✳</span><span>✳</span></div><div className="cover-bottom">SABOR &nbsp; • &nbsp; ROTINA &nbsp; • &nbsp; INSPIRAÇÃO</div></div>;
