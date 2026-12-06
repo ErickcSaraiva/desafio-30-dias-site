@@ -19,7 +19,7 @@ export const ebooks: Ebook[] = [
     description: "Uma seleção de 30 receitas regionais para levar os sabores do Amazonas à sua mesa.",
     price: 29.90, color: "terracotta", coverImage: "/ebooks/sabores-do-amazonas.png",
     benefits: ["Explore a culinária regional do Amazonas.", "Encontre ideias para variar suas refeições."],
-    included: ["30 receitas regionais", "E-book digital"], checkoutUrl: null,
+    included: ["30 receitas regionais", "E-book digital"], checkoutUrl: "https://payfast.greenn.com.br/210673/offer/ZuTjR7",
   },
   {
     slug: "30-dias-sem-acucar-cafe-da-manha", title: "Desafio 30 Dias Sem Açúcar – Café da Manhã",
@@ -35,7 +35,7 @@ export const ebooks: Ebook[] = [
     description: "Um cardápio para inspirar a organização do café da manhã durante a semana.",
     price: 14.90, color: "sage", coverImage: "/ebooks/cardapio-semanal.png",
     benefits: ["Organize o café da manhã da semana.", "Explore uma proposta de café da manhã fit amazônico."],
-    included: ["Cardápio semanal para o café da manhã fit amazônico", "E-book digital"], checkoutUrl: null,
+    included: ["Cardápio semanal para o café da manhã fit amazônico", "E-book digital"], checkoutUrl: "https://payfast.greenn.com.br/210674/offer/T8uI7I",
   },
   {
     slug: "cafe-da-manha-fit-amazonico", title: "Café da Manhã Fit Amazônico – 30 Receitas",
@@ -43,7 +43,7 @@ export const ebooks: Ebook[] = [
     description: "30 receitas para trazer variedade e inspiração amazônica ao café da manhã.",
     price: 24.90, color: "gold", coverImage: "/ebooks/cafe-da-manha-fit.png",
     benefits: ["Encontre ideias para variar o café da manhã.", "Explore receitas com inspiração amazônica."],
-    included: ["30 receitas de café da manhã fit amazônico", "E-book digital"], checkoutUrl: null,
+    included: ["30 receitas de café da manhã fit amazônico", "E-book digital"], checkoutUrl: "https://payfast.greenn.com.br/210675/offer/nrePY9",
   },
   {
     slug: "almoco-e-jantar-fit-amazonico", title: "Almoço e Jantar Fit Amazônico – 30 Receitas",
@@ -51,7 +51,7 @@ export const ebooks: Ebook[] = [
     description: "30 receitas com inspiração amazônica para variar o almoço e o jantar.",
     price: 29.90, color: "navy", coverImage: "/ebooks/almoco-jantar-fit.png",
     benefits: ["Encontre ideias para o almoço e o jantar.", "Explore receitas com inspiração amazônica."],
-    included: ["30 receitas de almoço e jantar fit amazônico", "E-book digital"], checkoutUrl: null,
+    included: ["30 receitas de almoço e jantar fit amazônico", "E-book digital"], checkoutUrl: "https://payfast.greenn.com.br/210676/offer/t67d5o",
   },
 ];
 
